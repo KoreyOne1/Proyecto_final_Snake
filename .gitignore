@@ -1,0 +1,6 @@
+# Ignorar ejecutables y compilados
+*.exe
+*.o
+
+# Ignorar carpeta de configuración de VS Code (opcional pero recomendado)
+.vscode/
